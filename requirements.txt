@@ -1,0 +1,2 @@
+dlt[cli,postgres]>=1.30.0
+psutil>=7.1.3

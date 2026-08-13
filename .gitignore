@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+.dlt/secrets.toml
+.dlt/pipelines/
+*.duckdb
+*.duckdb.wal
+
+.env
+*.md
